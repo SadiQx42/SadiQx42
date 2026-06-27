@@ -154,10 +154,7 @@ Legend: Less ░░░░░░░░░░░░░ More
 
 | Achievement | Details |
 |---|---|
-| 🎯 Project Shipped | 15+ projects deployed to production |
-| 🌟 Open Source | Contributed to 20+ repositories |
 | 📚 Self-Taught | 1000+ hours of continuous learning |
-| 🚀 Impact | Code used by 10K+ developers |
 | 🔗 Network | Connected with amazing builders worldwide |
 
 </div>
