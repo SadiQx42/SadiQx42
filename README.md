@@ -32,7 +32,6 @@ Currently brewing up projects that combine elegant code with powerful ML models.
 - Crafting sleek frontends with React
 - Building scalable backends with Node.js & FastAPI
 - Creating APIs that developers love
-- Deploying with Docker and cloud platforms
 
 ### 🧠 Problem Solving
 - Algorithm optimization & data structure design
@@ -52,34 +51,6 @@ Currently brewing up projects that combine elegant code with powerful ML models.
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=YOUR_USERNAME&theme=tokyonight&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&border_radius=10&layout=compact)
 
 </div>
-
----
-
-## 🚀 Featured Projects
-
-### [Project Alpha](https://github.com/YOUR_USERNAME/project-alpha)
-> **AI-Powered Content Generator**  
-> Built an intelligent system that generates contextual content using fine-tuned LLMs. Deployed on production with 99.5% uptime.
-```
-Tech: Python • PyTorch • FastAPI • React • PostgreSQL
-Stars: ⭐⭐⭐⭐⭐
-```
-
-### [Project Beta](https://github.com/YOUR_USERNAME/project-beta)
-> **Real-time Data Pipeline**  
-> High-performance data processing system handling 1M+ events/minute. Built for scale from day one.
-```
-Tech: Node.js • MongoDB • Docker • AWS • WebSockets
-Stars: ⭐⭐⭐⭐
-```
-
-### [Project Gamma](https://github.com/YOUR_USERNAME/project-gamma)
-> **Computer Vision Assistant**  
-> End-to-end ML pipeline for image classification with interactive web interface. 94% accuracy on custom dataset.
-```
-Tech: TensorFlow • OpenCV • Flask • React • Docker
-Stars: ⭐⭐⭐⭐
-```
 
 ---
 
