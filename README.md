@@ -1,25 +1,25 @@
 <!-- ═══════════════════════════════  H E R O  ═══════════════════════════════ -->
 <div align="center">
 
-<img src="./assets/hero.gif" alt="SadiQx42 — aurora hero banner" width="100%"/>
+<img src="./assets/hero-singularity.gif" alt="SadiQx42: a black hole with 42 at its heart, bending a spacetime grid" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=FF3FD2&center=true&vCenter=true&width=640&lines=Mastering+AI%2C+every+single+day;code+%C3%97+build+%C3%97+ship+%C3%97+repeat;The+answer+is+42.+The+question%3F+Let's+build+it.;Neural+nets+%E2%80%A2+Full-stack+%E2%80%A2+Cyber-safety" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7FE9FF&center=true&vCenter=true&width=640&lines=Mastering+AI%2C+every+single+day;code+%C3%97+build+%C3%97+ship+%C3%97+repeat;The+answer+is+42.+The+question%3F+Let's+build+it.;Neural+nets+%E2%80%A2+Full-stack+%E2%80%A2+Cyber-safety" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING-ff3fd2?style=for-the-badge&labelColor=0d0221" alt="status"/>
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-8b5cff?style=for-the-badge&labelColor=0d0221" alt="focus"/>
-<img src="https://img.shields.io/badge/ANSWER-42-38e8ff?style=for-the-badge&labelColor=0d0221" alt="answer 42"/>
-<img src="https://img.shields.io/github/followers/SadiQx42?style=for-the-badge&logo=github&logoColor=white&color=2af7b2&labelColor=0d0221" alt="followers"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING-30363d?style=for-the-badge&labelColor=0d1117" alt="status"/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-30363d?style=for-the-badge&labelColor=0d1117" alt="focus"/>
+<img src="https://img.shields.io/badge/ANSWER-42-30363d?style=for-the-badge&labelColor=0d1117" alt="answer 42"/>
+<img src="https://img.shields.io/github/followers/SadiQx42?style=for-the-badge&logo=github&logoColor=white&color=30363d&labelColor=0d1117" alt="followers"/>
 
 </div>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════════════════════════  A B O U T  ═══════════════════════════════ -->
-<h2 align="center">✦ About Me ✦</h2>
+<h2 align="center">About Me</h2>
 
 <p align="center">
 I'm a <b>BSc Software Engineering student</b> who builds <b>intelligent systems</b> that solve real-world problems.<br/>
@@ -34,7 +34,7 @@ and hunting down scammers with code. Always learning, always building, never set
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════════════════════════  W H A T   I   D O  ═══════════════════════════════ -->
-<h2 align="center">✦ What I Do ✦</h2>
+<h2 align="center">What I Do</h2>
 
 <table align="center">
 <tr>
@@ -80,7 +80,7 @@ and hunting down scammers with code. Always learning, always building, never set
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════════════════════════  F E A T U R E D  ═══════════════════════════════ -->
-<h2 align="center">✦ Featured Build ✦</h2>
+<h2 align="center">Featured Build</h2>
 
 <table align="center">
 <tr>
@@ -96,9 +96,9 @@ and hunting down scammers with code. Always learning, always building, never set
 - 🛡️ **Protects devices** with DNS blocklist profiles for iOS & Android, plus push alerts in **English & Arabic**
 
 <p align="center">
-  <a href="https://saqr-intel-api.onrender.com/docs"><img src="https://img.shields.io/badge/LIVE%20API-DOCS-ff3fd2?style=for-the-badge&logo=swagger&logoColor=white&labelColor=0d0221" alt="SAQR API docs"/></a>
-  <img src="https://img.shields.io/badge/DOMAIN-CYBERSECURITY-8b5cff?style=for-the-badge&labelColor=0d0221" alt="cybersecurity"/>
-  <img src="https://img.shields.io/badge/BUILT%20IN-ABU%20DHABI-38e8ff?style=for-the-badge&labelColor=0d0221" alt="Abu Dhabi"/>
+  <a href="https://saqr-intel-api.onrender.com/docs"><img src="https://img.shields.io/badge/LIVE%20API-DOCS-30363d?style=for-the-badge&logo=swagger&logoColor=white&labelColor=0d1117" alt="SAQR API docs"/></a>
+  <img src="https://img.shields.io/badge/DOMAIN-CYBERSECURITY-30363d?style=for-the-badge&labelColor=0d1117" alt="cybersecurity"/>
+  <img src="https://img.shields.io/badge/BUILT%20IN-ABU%20DHABI-30363d?style=for-the-badge&labelColor=0d1117" alt="Abu Dhabi"/>
 </p>
 
 </td>
@@ -108,33 +108,33 @@ and hunting down scammers with code. Always learning, always building, never set
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════════════════════════  S T A T S  ═══════════════════════════════ -->
-<h2 align="center">✦ Telemetry ✦</h2>
+<h2 align="center">Telemetry</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SadiQx42&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0d0221&title_color=ff3fd2&icon_color=38e8ff&text_color=c9b6ff&border_color=8b5cff&border_radius=12" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=SadiQx42&layout=compact&langs_count=6&bg_color=0d0221&title_color=ff3fd2&text_color=c9b6ff&border_color=8b5cff&border_radius=12" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SadiQx42&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0d1117&title_color=e6edf3&icon_color=7fe9ff&text_color=8b949e&border_color=30363d&border_radius=12" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=SadiQx42&layout=compact&langs_count=6&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d&border_radius=12" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SadiQx42&background=0D0221&border=8B5CFF&stroke=8B5CFF&ring=FF3FD2&fire=FF3FD2&currStreakNum=38E8FF&sideNums=F2E9FF&currStreakLabel=FF3FD2&sideLabels=C9B6FF&dates=8B8BB8&border_radius=12" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=SadiQx42&background=0D1117&border=30363D&stroke=30363D&ring=7FE9FF&fire=E6EDF3&currStreakNum=7FE9FF&sideNums=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681&border_radius=12" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SadiQx42&bg_color=0d0221&color=c9b6ff&line=ff3fd2&point=38e8ff&area=true&area_color=8b5cff&hide_border=true&radius=12&title_color=ff3fd2" alt="Contribution graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SadiQx42&bg_color=0d1117&color=8b949e&line=7fe9ff&point=e6edf3&area=true&area_color=7fe9ff&hide_border=true&radius=12&title_color=e6edf3" alt="Contribution graph"/>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SadiQx42/SadiQx42/output/github-snake-aurora.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SadiQx42/SadiQx42/output/github-snake-cosmic.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SadiQx42/SadiQx42/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/SadiQx42/SadiQx42/output/github-snake-aurora.svg" alt="Snake eating my contribution graph" width="100%"/>
+    <img src="https://raw.githubusercontent.com/SadiQx42/SadiQx42/output/github-snake-cosmic.svg" alt="Snake eating my contribution graph" width="100%"/>
   </picture>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════════════════════════  P H I L O S O P H Y  ═══════════════════════════════ -->
-<h2 align="center">✦ The 42 Protocol ✦</h2>
+<h2 align="center">The 42 Protocol</h2>
 
 ```python
 class SadiQ:
@@ -193,7 +193,7 @@ So I build things to find better questions.
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════════════════════════  C O L L A B  ═══════════════════════════════ -->
-<h2 align="center">✦ Let's Collaborate ✦</h2>
+<h2 align="center">Let's Collaborate</h2>
 
 <p align="center">
 🤝 Impactful ML projects &nbsp;·&nbsp; 🌍 Open-source contributions &nbsp;·&nbsp; ☕ Cutting-edge tech over coffee &nbsp;·&nbsp; 🛠️ Cool stuff people actually use
@@ -207,17 +207,17 @@ So I build things to find better questions.
 <h3 align="center">📡 Connect</h3>
 
 <p align="center">
-  <a href="https://github.com/SadiQx42"><img src="https://img.shields.io/badge/GITHUB-SadiQx42-ff3fd2?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/sadiqhussain01/"><img src="https://img.shields.io/badge/LINKEDIN-sadiqhussain01-8b5cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221" alt="LinkedIn"/></a>
+  <a href="https://github.com/SadiQx42"><img src="https://img.shields.io/badge/GITHUB-SadiQx42-30363d?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/sadiqhussain01/"><img src="https://img.shields.io/badge/LINKEDIN-sadiqhussain01-30363d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
 </p>
 
 <!-- ═══════════════════════════════  F I N A L E  ═══════════════════════════════ -->
 <div align="center">
-  <img src="./assets/hands-42.gif" alt="Two particle hands holding a glowing 42" width="100%"/>
+  <img src="./assets/hands-event-horizon.gif" alt="Particle hands holding a black hole whose gravity bends the 42 into light" width="100%"/>
   <br/>
-  <sub><i>the answer, held. ✦ what will you ask it?</i></sub>
+  <sub><i>even light bends around the answer.</i></sub>
   <br/><br/>
   <img src="./assets/footer.svg" alt="Don't Panic" width="100%"/>
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=SadiQx42&color=a14bff&style=for-the-badge&label=TRAVELLERS+SINCE+42" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=SadiQx42&color=7fe9ff&style=flat-square&label=OBSERVERS" alt="profile views"/>
 </div>

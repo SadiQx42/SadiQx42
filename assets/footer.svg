@@ -1,24 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
-<defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#12052a"/></linearGradient>
-<linearGradient id="a1" x1="0" x2="1"><stop offset="0" stop-color="#8b5cff"/><stop offset=".5" stop-color="#ff3fd2"/><stop offset="1" stop-color="#8b5cff"/></linearGradient>
-<linearGradient id="a2" x1="0" x2="1"><stop offset="0" stop-color="#2af7b2"/><stop offset=".5" stop-color="#38e8ff"/><stop offset="1" stop-color="#2af7b2"/></linearGradient>
-<linearGradient id="a3" x1="0" x2="1"><stop offset="0" stop-color="#3b1d6e"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient>
-<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
 <style>
-.t{font:900 34px 'Orbitron','Segoe UI',Verdana,sans-serif;letter-spacing:6px;fill:#f2e9ff}
-.s{font:500 13px 'JetBrains Mono',Consolas,monospace;fill:#c9b6ff;letter-spacing:1px}
-.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.55}}
+.t{font:300 30px 'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:10px;fill:#e6edf3}
+.s{font:400 12px 'JetBrains Mono',Consolas,monospace;fill:#8b949e;letter-spacing:1px}
+.c{font:400 11px 'JetBrains Mono',Consolas,monospace;fill:#6e7681;letter-spacing:2px}
 </style>
-<rect width="900" height="200" fill="url(#sky)"/>
-<path d="M0 120 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 q75.0 -26 150.0 0 t150.0 0 V200 H0 Z" fill="url(#a1)" opacity=".35">
-  <animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="14s" repeatCount="indefinite"/></path>
-<path d="M0 138 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 q50.0 -18 100.0 0 t100.0 0 V200 H0 Z" fill="url(#a2)" opacity=".25">
-  <animateTransform attributeName="transform" type="translate" values="-400 0;0 0" dur="10s" repeatCount="indefinite"/></path>
-<path d="M0 160 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 q60.0 -14 120.0 0 t120.0 0 V200 H0 Z" fill="url(#a3)" opacity=".95">
-  <animateTransform attributeName="transform" type="translate" values="0 0;-480 0" dur="18s" repeatCount="indefinite"/></path>
-<text x="450" y="70" text-anchor="middle" class="t p" filter="url(#glow)">DON'T PANIC</text>
-<text x="450" y="100" text-anchor="middle" class="s">the answer is 42 · the question is what we build next</text>
-<text x="450" y="188" text-anchor="middle" class="s" fill-opacity=".8">SadiQx42 ✦ 2026</text>
+<g transform="translate(450 70)">
+  <ellipse rx="220" ry="34" fill="none" stroke="#21262d"/>
+  <ellipse rx="150" ry="23" fill="none" stroke="#30363d"/>
+  <ellipse rx="86" ry="13" fill="none" stroke="#30363d" stroke-dasharray="2 4"/>
+  <circle r="9" fill="#000" stroke="#e6fbff" stroke-width="1.2"/>
+  <circle r="2.4" fill="#e6fbff">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M220 0 A220 34 0 1 1 -220 0 A220 34 0 1 1 220 0"/></circle>
+  <circle r="2" fill="#7fe9ff">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M-150 0 A150 23 0 1 0 150 0 A150 23 0 1 0 -150 0"/></circle>
+  <circle r="1.6" fill="#7fe9ff" opacity=".8">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M86 0 A86 13 0 1 1 -86 0 A86 13 0 1 1 86 0"/></circle>
+</g>
+<text x="450" y="148" text-anchor="middle" class="t">DON'T PANIC</text>
+<text x="450" y="174" text-anchor="middle" class="s">the answer is 42 · the question is what we build next</text>
+<text x="450" y="200" text-anchor="middle" class="c">SADIQX42 · 2026</text>
 </svg>
