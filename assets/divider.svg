@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24">
+<defs>
+<linearGradient id="g" x1="0" x2="900" y1="0" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+  <stop offset="0" stop-color="#38e8ff" stop-opacity="0"/>
+  <stop offset=".25" stop-color="#8b5cff"/>
+  <stop offset=".5" stop-color="#ff3fd2"/>
+  <stop offset=".75" stop-color="#2af7b2"/>
+  <stop offset="1" stop-color="#38e8ff" stop-opacity="0"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-900 0;900 0" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".15" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="900" height="24" fill="url(#fade)"/></mask>
+<filter id="b"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g mask="url(#m)">
+<rect x="0" y="9" width="900" height="6" fill="url(#g)" filter="url(#b)"/>
+<rect x="0" y="11" width="900" height="2" fill="url(#g)"/>
+</g>
+<g font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#f2e9ff">
+<rect x="432" y="4" width="36" height="16" rx="8" fill="#0d0221" stroke="#ff3fd2"/>
+<text x="450" y="16" text-anchor="middle">42</text></g>
+</svg>
