@@ -4,7 +4,7 @@
 <img src="./assets/hero-singularity.gif" alt="SadiQx42: a black hole with 42 at its heart, bending a spacetime grid" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7FE9FF&center=true&vCenter=true&width=640&lines=Mastering+AI%2C+every+single+day;code+%C3%97+build+%C3%97+ship+%C3%97+repeat;The+answer+is+42.+The+question%3F+What's+next?;Neural+nets+%E2%80%A2+Full-stack+%E2%80%A2+Cyber-safety" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7FE9FF&center=true&vCenter=true&width=640&lines=Mastering+AI%2C+every+single+day;code+%C3%97+build+%C3%97+ship+%C3%97+repeat;The+answer+is+42.+The+question%3F+What's+next?;Intelligent Systems+LLM agents+%E2%80%A2+Full-stack+%E2%80%A2+Cyber-safety" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -24,7 +24,7 @@
 <p align="center">
 I'm a <b>BSc Software Engineering student</b> who builds <b>intelligent systems</b> that solve real-world problems.<br/>
 I live where <b>algorithms, data and creativity</b> meet: training models, shipping full-stack apps,<br/>
-and hunting down scammers with code. Always learning, always building, never settling.
+and hunting down missing LLM projects.
 </p>
 
 <div align="center">
@@ -40,14 +40,14 @@ and hunting down scammers with code. Always learning, always building, never set
 <tr>
 <th align="center">🤖 Machine Learning & AI</th>
 <th align="center">💻 Full-Stack Development</th>
-<th align="center">🧠 Problem Solving</th>
+<th align="center">🧠 Cooking towards Agentic verse</th>
 </tr>
 <tr>
 <td valign="top">
 
-- Neural networks that actually make sense
-- Training on large datasets
-- Fine-tuning language models
+- Systems that are actually Intelligent
+- Training Models for Iaas (Intelligence as a Service)
+- Vibe coding but Reverse Engineered
 - Experimenting with new architectures
 
 </td>
@@ -173,7 +173,7 @@ So I build things to find better questions.
 
 </details>
 
-<h3 align="center">🎓 Currently Learning</h3>
+<h3 align="center">🎓 Mastering that's demanding</h3>
 
 <table align="center">
 <tr>
