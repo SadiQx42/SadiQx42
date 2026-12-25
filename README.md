@@ -4,7 +4,7 @@
 <img src="./assets/hero-singularity.gif" alt="SadiQx42: a black hole with 42 at its heart, bending a spacetime grid" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7FE9FF&center=true&vCenter=true&width=640&lines=Mastering+AI%2C+every+single+day;code+%C3%97+build+%C3%97+ship+%C3%97+repeat;The+answer+is+42.+The+question%3F+Let's+build+it.;Neural+nets+%E2%80%A2+Full-stack+%E2%80%A2+Cyber-safety" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7FE9FF&center=true&vCenter=true&width=640&lines=Mastering+AI%2C+every+single+day;code+%C3%97+build+%C3%97+ship+%C3%97+repeat;The+answer+is+42.+The+question%3F+What+to+build?.;Neural+nets+%E2%80%A2+Full-stack+%E2%80%A2+Cyber-safety" alt="Typing SVG"/>
 </a>
 
 <br/>
